@@ -22,9 +22,10 @@ Building Minecraft servers, plugins and the web platforms around them.
 - ☕ I write **Java** plugins for Paper and Velocity, and full-stack **Node.js, React and TypeScript** for the web side
 - 🖥️ I handle the whole stack myself: Linux servers, nginx, proxies, databases, Discord bots
 - 🔭 Currently working on **Semi Hardcore**, our second server (launched November 2026): Blood Moons, raids and relics
+- 🕹️ I also make **[VI Trainer](https://github.com/IkBrian/VI-Trainer)**, an open-source single-player trainer for GTA VI, in **C++**
 - 🎮 And when I'm not building, I'm gaming
 
-## 🚀 Featured project
+## 🚀 Featured projects
 
 <table>
 <tr>
@@ -43,12 +44,29 @@ A real hardcore Minecraft SMP, where death actually matters: two survival server
 
 </td>
 </tr>
+<tr>
+<td width="120" align="center">
+<a href="https://github.com/IkBrian/VI-Trainer"><img src="assets/vi-trainer.png" width="96" alt="VI Trainer"></a>
+</td>
+<td>
+
+### [VI Trainer](https://github.com/IkBrian/VI-Trainer)
+A free, open-source single-player trainer for GTA VI: god mode, noclip, a vehicle spawner, a gravity gun, weapons, money and teleports, in a menu styled after the game's sunset colours.
+
+`C++` · `Dear ImGui + Direct3D 11` · `60+ features` · `329 vehicles, 106 weapons`
+
+[![Release](https://img.shields.io/github/v/release/IkBrian/VI-Trainer?style=flat-square&color=c9349b&label=release)](https://github.com/IkBrian/VI-Trainer/releases/latest)
+[![Stars](https://img.shields.io/github/stars/IkBrian/VI-Trainer?style=flat-square&color=ff9b55)](https://github.com/IkBrian/VI-Trainer)
+
+</td>
+</tr>
 </table>
 
 ## 🧰 Tech stack
 
 **Languages**<br/>
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
