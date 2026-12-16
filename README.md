@@ -22,7 +22,7 @@ Building Minecraft servers, plugins and the web platforms around them.
 - ☕ I write **Java** plugins for Paper and Velocity, and full-stack **Node.js, React and TypeScript** for the web side
 - 🖥️ I handle the whole stack myself: Linux servers, nginx, proxies, databases, Discord bots
 - 🔭 Currently working on **Semi Hardcore**, our second server (launched November 2026): Blood Moons, raids and relics
-- 🕹️ I also make **[VI Trainer](https://github.com/IkBrian/VI-Trainer)**, an open-source single-player trainer for GTA VI, in **C++**
+- 🕹️ I also make GTA VI mods in **C++**: **[VI Trainer](https://github.com/IkBrian/VI-Trainer)**, an open-source single-player trainer, and **[VI-Presence](https://github.com/IkBrian/VI-Presence)**, Discord Rich Presence for the game
 - 🎮 And when I'm not building, I'm gaming
 
 ## 🚀 Featured projects
@@ -57,6 +57,22 @@ A free, open-source single-player trainer for GTA VI: god mode, noclip, a vehicl
 
 [![Release](https://img.shields.io/github/v/release/IkBrian/VI-Trainer?style=flat-square&color=c9349b&label=release)](https://github.com/IkBrian/VI-Trainer/releases/latest)
 [![Stars](https://img.shields.io/github/stars/IkBrian/VI-Trainer?style=flat-square&color=ff9b55)](https://github.com/IkBrian/VI-Trainer)
+
+</td>
+</tr>
+<tr>
+<td width="120" align="center">
+<a href="https://github.com/IkBrian/VI-Presence"><img src="assets/vi-presence.png" width="96" alt="VI-Presence"></a>
+</td>
+<td>
+
+### [VI-Presence](https://github.com/IkBrian/VI-Presence)
+Discord Rich Presence for GTA VI: shows the mission you're on and whether you're playing as Jason or Lucia, with a character icon that switches with you. One drop-in DLL, no other mods needed.
+
+`C++` · `Discord RPC` · `read-only, checked memory reads` · `105 missions by name`
+
+[![Release](https://img.shields.io/github/v/release/IkBrian/VI-Presence?style=flat-square&color=c9349b&label=release)](https://github.com/IkBrian/VI-Presence/releases/latest)
+[![Stars](https://img.shields.io/github/stars/IkBrian/VI-Presence?style=flat-square&color=ff9b55)](https://github.com/IkBrian/VI-Presence)
 
 </td>
 </tr>
