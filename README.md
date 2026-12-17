@@ -22,7 +22,7 @@ Building Minecraft servers, plugins and the web platforms around them.
 - ☕ I write **Java** plugins for Paper and Velocity, and full-stack **Node.js, React and TypeScript** for the web side
 - 🖥️ I handle the whole stack myself: Linux servers, nginx, proxies, databases, Discord bots
 - 🔭 Currently working on **Semi Hardcore**, our second server (launched November 2026): Blood Moons, raids and relics
-- 🕹️ I also make GTA VI mods in **C++**: **[VI Trainer](https://github.com/IkBrian/VI-Trainer)**, an open-source single-player trainer, and **[VI-Presence](https://github.com/IkBrian/VI-Presence)**, Discord Rich Presence for the game
+- 🕹️ I also make GTA VI mods in **C++**: **[VI Trainer](https://github.com/IkBrian/VI-Trainer)**, an open-source single-player trainer, **[VI-Presence](https://github.com/IkBrian/VI-Presence)**, Discord Rich Presence for the game, and **[VI-CopBlips](https://github.com/IkBrian/VI-CopBlips)**, which puts the cops back on the minimap
 - 🎮 And when I'm not building, I'm gaming
 
 ## 🚀 Featured projects
@@ -73,6 +73,22 @@ Discord Rich Presence for GTA VI: shows the mission you're on and whether you're
 
 [![Release](https://img.shields.io/github/v/release/IkBrian/VI-Presence?style=flat-square&color=c9349b&label=release)](https://github.com/IkBrian/VI-Presence/releases/latest)
 [![Stars](https://img.shields.io/github/stars/IkBrian/VI-Presence?style=flat-square&color=ff9b55)](https://github.com/IkBrian/VI-Presence)
+
+</td>
+</tr>
+<tr>
+<td width="120" align="center">
+<a href="https://github.com/IkBrian/VI-CopBlips"><img src="assets/vi-copblips.png" width="96" alt="VI-CopBlips"></a>
+</td>
+<td>
+
+### [VI-CopBlips](https://github.com/IkBrian/VI-CopBlips)
+Police back on the GTA VI minimap: red and blue flashing dots for every cop nearby, like in GTA V. Cops in the same car share one bigger dot. One drop-in DLL, no other mods needed.
+
+`C++` · `game map blips` · `script-thread hook` · `~0.02 ms per update`
+
+[![Release](https://img.shields.io/github/v/release/IkBrian/VI-CopBlips?style=flat-square&color=c9349b&label=release)](https://github.com/IkBrian/VI-CopBlips/releases/latest)
+[![Stars](https://img.shields.io/github/stars/IkBrian/VI-CopBlips?style=flat-square&color=ff9b55)](https://github.com/IkBrian/VI-CopBlips)
 
 </td>
 </tr>
