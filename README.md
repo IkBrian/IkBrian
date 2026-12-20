@@ -1,11 +1,6 @@
 <div align="center">
 
-# IkBrian
-
-**Founder & developer of [One Life Hardcore](https://github.com/One-Life-Hardcore)**<br/>
-Building Minecraft servers, plugins and the web platforms around them.
-
-<br/>
+<img src="assets/header.png" width="100%" alt="IkBrian: Minecraft servers, game mods and the web around them">
 
 [![Discord](https://img.shields.io/badge/Discord-ikBrian-5865F2?style=for-the-badge&logo=discord&logoColor=white)](#-connect)
 [![Instagram](https://img.shields.io/badge/Instagram-IkBrian-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/IkBrian)
@@ -14,113 +9,91 @@ Building Minecraft servers, plugins and the web platforms around them.
 
 </div>
 
----
+## 👋 About me
 
-## 👨‍💻 About me
-
-- 🏗️ I run and build **One Life Hardcore**, a hardcore Minecraft network where you only get one life
-- ☕ I write **Java** plugins for Paper and Velocity, and full-stack **Node.js, React and TypeScript** for the web side
-- 🖥️ I handle the whole stack myself: Linux servers, nginx, proxies, databases, Discord bots
-- 🔭 Currently working on **Semi Hardcore**, our second server (launched November 2026): Blood Moons, raids and relics
-- 🕹️ I also make GTA VI mods in **C++**: **[VI Trainer](https://github.com/IkBrian/VI-Trainer)**, an open-source single-player trainer, **[VI-Presence](https://github.com/IkBrian/VI-Presence)**, Discord Rich Presence for the game, and **[VI-CopBlips](https://github.com/IkBrian/VI-CopBlips)**, which puts the cops back on the minimap
-- 🎮 And when I'm not building, I'm gaming
-
-## 🚀 Featured projects
+I'm the founder and developer of **[One Life Hardcore](https://github.com/One-Life-Hardcore)**, a hardcore Minecraft network where you only get one life. I build all of it myself: the plugins, the website, the Discord bot and the Linux servers it runs on. On the side I make open-source **GTA VI mods** in C++.
 
 <table>
 <tr>
-<td width="120" align="center">
-<a href="https://github.com/One-Life-Hardcore"><img src="https://raw.githubusercontent.com/One-Life-Hardcore/.github/main/profile/logo.png" width="96" alt="One Life Hardcore"></a>
+<td align="center" width="25%"><h3>1,600+</h3><sub>players on One Life Hardcore</sub></td>
+<td align="center" width="25%"><h3>38</h3><sub>custom Minecraft plugins</sub></td>
+<td align="center" width="25%"><h3>3</h3><sub>open-source GTA VI mods</sub></td>
+<td align="center" width="25%"><h3>2,000+</h3><sub>mod downloads in the first week</sub></td>
+</tr>
+</table>
+
+## ⛏️ One Life Hardcore
+
+<table>
+<tr>
+<td width="140" align="center">
+<a href="https://github.com/One-Life-Hardcore"><img src="https://raw.githubusercontent.com/One-Life-Hardcore/.github/main/profile/logo.png" width="110" alt="One Life Hardcore"></a>
 </td>
 <td>
 
-### [One Life Hardcore](https://github.com/One-Life-Hardcore)
-A real hardcore Minecraft SMP, where death actually matters: two survival servers, a Lobby queue and a proxy network, all running on custom software.
+A real hardcore Minecraft SMP, where death actually matters. A proxy network with a lobby queue and three survival servers: **One Life Hardcore**, **One Life Hardcore 2.0** and **Semi Hardcore** (Blood Moons, raids and relics), all running on custom software.
 
-`38 custom plugins` · `1,600+ players` · `website, wiki and admin panel` · `Discord bot`
+`Java` · `Paper + Velocity` · `38 custom plugins` · `website, wiki and admin panel` · `Discord bot`
 
 [![Players online](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.mcsrvstat.us%2F3%2Fplay.onelifehardcore.net&query=%24.players.online&suffix=%20online&label=play.onelifehardcore.net&color=22c55e&style=flat-square)](https://onelifehardcore.net)
 [![Website](https://img.shields.io/badge/onelifehardcore.net-visit-0ea5e9?style=flat-square)](https://onelifehardcore.net)
+[![Discord](https://img.shields.io/badge/Discord-join-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/xR55H8zGD4)
 
 </td>
 </tr>
+</table>
+
+## 🌴 GTA VI mods
+
+Free and open source, one drop-in file each, and they work together.
+
+<table>
 <tr>
-<td width="120" align="center">
-<a href="https://github.com/IkBrian/VI-Trainer"><img src="assets/vi-trainer.png" width="96" alt="VI Trainer"></a>
+<td width="33%" valign="top">
+<a href="https://github.com/IkBrian/VI-Trainer"><img src="https://raw.githubusercontent.com/IkBrian/VI-Trainer/main/docs/store/banner.png" alt="VI Trainer"></a>
+
+**[VI Trainer](https://github.com/IkBrian/VI-Trainer)**<br/>
+<sub>Single-player trainer: god mode, noclip, a vehicle spawner, a gravity gun, weapons, money and teleports.</sub>
+
+<sub>`C++` · `Dear ImGui` · `60+ features`</sub>
+
+[![Release](https://img.shields.io/github/v/release/IkBrian/VI-Trainer?style=flat-square&color=c9349b&label=&labelColor=1d0a33)](https://github.com/IkBrian/VI-Trainer/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/IkBrian/VI-Trainer/total?style=flat-square&color=8e2a8c&label=downloads&labelColor=1d0a33)](https://github.com/IkBrian/VI-Trainer/releases)
 </td>
-<td>
+<td width="33%" valign="top">
+<a href="https://github.com/IkBrian/VI-Presence"><img src="https://raw.githubusercontent.com/IkBrian/VI-Presence/main/docs/modpage/banner.png" alt="VI-Presence"></a>
 
-### [VI Trainer](https://github.com/IkBrian/VI-Trainer)
-A free, open-source single-player trainer for GTA VI: god mode, noclip, a vehicle spawner, a gravity gun, weapons, money and teleports, in a menu styled after the game's sunset colours.
+**[VI-Presence](https://github.com/IkBrian/VI-Presence)**<br/>
+<sub>Discord Rich Presence: your town, vehicle, speed, weather and mission, live on Discord. Press F12 to change how it looks.</sub>
 
-`C++` · `Dear ImGui + Direct3D 11` · `60+ features` · `329 vehicles, 106 weapons`
+<sub>`C++` · `Discord RPC` · `read-only`</sub>
 
-[![Release](https://img.shields.io/github/v/release/IkBrian/VI-Trainer?style=flat-square&color=c9349b&label=release)](https://github.com/IkBrian/VI-Trainer/releases/latest)
-[![Stars](https://img.shields.io/github/stars/IkBrian/VI-Trainer?style=flat-square&color=ff9b55)](https://github.com/IkBrian/VI-Trainer)
-
+[![Release](https://img.shields.io/github/v/release/IkBrian/VI-Presence?style=flat-square&color=c9349b&label=&labelColor=1d0a33)](https://github.com/IkBrian/VI-Presence/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/IkBrian/VI-Presence/total?style=flat-square&color=8e2a8c&label=downloads&labelColor=1d0a33)](https://github.com/IkBrian/VI-Presence/releases)
 </td>
-</tr>
-<tr>
-<td width="120" align="center">
-<a href="https://github.com/IkBrian/VI-Presence"><img src="assets/vi-presence.png" width="96" alt="VI-Presence"></a>
-</td>
-<td>
+<td width="33%" valign="top">
+<a href="https://github.com/IkBrian/VI-CopBlips"><img src="https://raw.githubusercontent.com/IkBrian/VI-CopBlips/main/docs/modpage/banner.png" alt="VI-CopBlips"></a>
 
-### [VI-Presence](https://github.com/IkBrian/VI-Presence)
-Discord Rich Presence for GTA VI: shows the mission you're on and whether you're playing as Jason or Lucia, with a character icon that switches with you. One drop-in DLL, no other mods needed.
+**[VI-CopBlips](https://github.com/IkBrian/VI-CopBlips)**<br/>
+<sub>Police back on the minimap: red and blue flashing dots, like GTA V. Standalone, or as a VISE plugin.</sub>
 
-`C++` · `Discord RPC` · `read-only, checked memory reads` · `105 missions by name`
+<sub>`C++` · `map blips` · `~0.02 ms per update`</sub>
 
-[![Release](https://img.shields.io/github/v/release/IkBrian/VI-Presence?style=flat-square&color=c9349b&label=release)](https://github.com/IkBrian/VI-Presence/releases/latest)
-[![Stars](https://img.shields.io/github/stars/IkBrian/VI-Presence?style=flat-square&color=ff9b55)](https://github.com/IkBrian/VI-Presence)
-
-</td>
-</tr>
-<tr>
-<td width="120" align="center">
-<a href="https://github.com/IkBrian/VI-CopBlips"><img src="assets/vi-copblips.png" width="96" alt="VI-CopBlips"></a>
-</td>
-<td>
-
-### [VI-CopBlips](https://github.com/IkBrian/VI-CopBlips)
-Police back on the GTA VI minimap: red and blue flashing dots for every cop nearby, like in GTA V. Cops in the same car share one bigger dot. One drop-in DLL, no other mods needed.
-
-`C++` · `game map blips` · `script-thread hook` · `~0.02 ms per update`
-
-[![Release](https://img.shields.io/github/v/release/IkBrian/VI-CopBlips?style=flat-square&color=c9349b&label=release)](https://github.com/IkBrian/VI-CopBlips/releases/latest)
-[![Stars](https://img.shields.io/github/stars/IkBrian/VI-CopBlips?style=flat-square&color=ff9b55)](https://github.com/IkBrian/VI-CopBlips)
-
+[![Release](https://img.shields.io/github/v/release/IkBrian/VI-CopBlips?style=flat-square&color=c9349b&label=&labelColor=1d0a33)](https://github.com/IkBrian/VI-CopBlips/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/IkBrian/VI-CopBlips/total?style=flat-square&color=8e2a8c&label=downloads&labelColor=1d0a33)](https://github.com/IkBrian/VI-CopBlips/releases)
 </td>
 </tr>
 </table>
 
 ## 🧰 Tech stack
 
-**Languages**<br/>
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+<div align="center">
 
-**Frameworks and platforms**<br/>
-![Paper](https://img.shields.io/badge/Paper-1f2937?style=flat-square)
-![Velocity](https://img.shields.io/badge/Velocity-1fa3ff?style=flat-square)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+<img src="https://skillicons.dev/icons?i=java,cpp,ts,js,html,css,bash&perline=7" alt="Java, C++, TypeScript, JavaScript, HTML, CSS, Bash"><br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,react,vite,tailwind,linux,nginx,sqlite,gradle,git,discord&perline=11" alt="Node.js, Express, React, Vite, Tailwind, Linux, nginx, SQLite, Gradle, Git, Discord"><br/>
+<sub>Plus <b>Paper</b> and <b>Velocity</b> for the Minecraft side, and <b>Dear ImGui + Direct3D 11</b> for the mods.</sub>
 
-**Infrastructure**<br/>
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![nginx](https://img.shields.io/badge/nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Discord API](https://img.shields.io/badge/Discord_API-5865F2?style=flat-square&logo=discord&logoColor=white)
+</div>
 
 ## 🎮 Games I play
 
@@ -163,10 +136,14 @@ Police back on the GTA VI minimap: red and blue flashing dots for every cop near
 
 ## 📫 Connect
 
-| | |
-| --- | --- |
-| <img src="https://cdn.simpleicons.org/discord/5865F2" width="16"> **Discord** | `ikBrian` |
-| <img src="https://cdn.simpleicons.org/instagram/E4405F" width="16"> **Instagram** | [@IkBrian](https://instagram.com/IkBrian) |
-| <img src="https://cdn.simpleicons.org/steam/66c0f4" width="16"> **Steam** | [IkBrian](https://steamcommunity.com/id/IkBrian/) |
-| 🌐 **Website** | [onelifehardcore.net](https://onelifehardcore.net) |
-| 💬 **Community** | [One Life Hardcore Discord](https://discord.gg/xR55H8zGD4) |
+<div align="center">
+
+<a href="#-connect"><img src="https://img.shields.io/badge/Discord-ikBrian-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord: ikBrian"></a>
+<a href="https://instagram.com/IkBrian"><img src="https://img.shields.io/badge/Instagram-@IkBrian-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
+<a href="https://steamcommunity.com/id/IkBrian/"><img src="https://img.shields.io/badge/Steam-IkBrian-171a21?style=flat-square&logo=steam&logoColor=white" alt="Steam"></a>
+<a href="https://onelifehardcore.net"><img src="https://img.shields.io/badge/Website-onelifehardcore.net-0ea5e9?style=flat-square" alt="Website"></a>
+<a href="https://discord.gg/xR55H8zGD4"><img src="https://img.shields.io/badge/Community-One_Life_Hardcore_Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="One Life Hardcore Discord"></a>
+
+<sub>Discord username: <code>ikBrian</code></sub>
+
+</div>
