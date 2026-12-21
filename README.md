@@ -17,7 +17,7 @@ I'm the founder and developer of **[One Life Hardcore](https://github.com/One-Li
 <tr>
 <td align="center" width="25%"><h3>1,600+</h3><sub>players on One Life Hardcore</sub></td>
 <td align="center" width="25%"><h3>38</h3><sub>custom Minecraft plugins</sub></td>
-<td align="center" width="25%"><h3>3</h3><sub>open-source GTA VI mods</sub></td>
+<td align="center" width="25%"><h3>4</h3><sub>open-source GTA VI mods</sub></td>
 <td align="center" width="25%"><h3>2,000+</h3><sub>mod downloads in the first week</sub></td>
 </tr>
 </table>
@@ -49,7 +49,7 @@ Free and open source, one drop-in file each, and they work together.
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/IkBrian/VI-Trainer"><img src="https://raw.githubusercontent.com/IkBrian/VI-Trainer/main/docs/store/banner.png" alt="VI Trainer"></a>
 
 **[VI Trainer](https://github.com/IkBrian/VI-Trainer)**<br/>
@@ -60,7 +60,7 @@ Free and open source, one drop-in file each, and they work together.
 [![Release](https://img.shields.io/github/v/release/IkBrian/VI-Trainer?style=flat-square&color=c9349b&label=&labelColor=1d0a33)](https://github.com/IkBrian/VI-Trainer/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/IkBrian/VI-Trainer/total?style=flat-square&color=8e2a8c&label=downloads&labelColor=1d0a33)](https://github.com/IkBrian/VI-Trainer/releases)
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/IkBrian/VI-Presence"><img src="https://raw.githubusercontent.com/IkBrian/VI-Presence/main/docs/modpage/banner.png" alt="VI-Presence"></a>
 
 **[VI-Presence](https://github.com/IkBrian/VI-Presence)**<br/>
@@ -71,7 +71,9 @@ Free and open source, one drop-in file each, and they work together.
 [![Release](https://img.shields.io/github/v/release/IkBrian/VI-Presence?style=flat-square&color=c9349b&label=&labelColor=1d0a33)](https://github.com/IkBrian/VI-Presence/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/IkBrian/VI-Presence/total?style=flat-square&color=8e2a8c&label=downloads&labelColor=1d0a33)](https://github.com/IkBrian/VI-Presence/releases)
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/IkBrian/VI-CopBlips"><img src="https://raw.githubusercontent.com/IkBrian/VI-CopBlips/main/docs/modpage/banner.png" alt="VI-CopBlips"></a>
 
 **[VI-CopBlips](https://github.com/IkBrian/VI-CopBlips)**<br/>
@@ -81,6 +83,17 @@ Free and open source, one drop-in file each, and they work together.
 
 [![Release](https://img.shields.io/github/v/release/IkBrian/VI-CopBlips?style=flat-square&color=c9349b&label=&labelColor=1d0a33)](https://github.com/IkBrian/VI-CopBlips/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/IkBrian/VI-CopBlips/total?style=flat-square&color=8e2a8c&label=downloads&labelColor=1d0a33)](https://github.com/IkBrian/VI-CopBlips/releases)
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/IkBrian/VI-SeaLevel"><img src="https://raw.githubusercontent.com/IkBrian/VI-SeaLevel/main/docs/banner.png" alt="VI-SeaLevel"></a>
+
+**[VI-SeaLevel](https://github.com/IkBrian/VI-SeaLevel)**<br/>
+<sub>Flood Leonida or drain the sea: the streets around you go under water, and it can creep up like a real flood.</sub>
+
+<sub>`C++` · `water table` · `-40 m to +120 m`</sub>
+
+[![Release](https://img.shields.io/github/v/release/IkBrian/VI-SeaLevel?style=flat-square&color=c9349b&label=&labelColor=1d0a33)](https://github.com/IkBrian/VI-SeaLevel/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/IkBrian/VI-SeaLevel/total?style=flat-square&color=8e2a8c&label=downloads&labelColor=1d0a33)](https://github.com/IkBrian/VI-SeaLevel/releases)
 </td>
 </tr>
 </table>
