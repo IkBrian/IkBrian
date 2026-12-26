@@ -17,7 +17,7 @@ I'm the founder and developer of **[One Life Hardcore](https://github.com/One-Li
 <tr>
 <td align="center" width="25%"><h3>1,600+</h3><sub>players on One Life Hardcore</sub></td>
 <td align="center" width="25%"><h3>38</h3><sub>custom Minecraft plugins</sub></td>
-<td align="center" width="25%"><h3>4</h3><sub>open-source GTA VI mods</sub></td>
+<td align="center" width="25%"><h3>5</h3><sub>open-source GTA VI mods</sub></td>
 <td align="center" width="25%"><h3>2,000+</h3><sub>mod downloads in the first week</sub></td>
 </tr>
 </table>
@@ -94,6 +94,19 @@ Free and open source, one drop-in file each, and they work together.
 
 [![Release](https://img.shields.io/github/v/release/IkBrian/VI-SeaLevel?style=flat-square&color=c9349b&label=&labelColor=1d0a33)](https://github.com/IkBrian/VI-SeaLevel/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/IkBrian/VI-SeaLevel/total?style=flat-square&color=8e2a8c&label=downloads&labelColor=1d0a33)](https://github.com/IkBrian/VI-SeaLevel/releases)
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" align="center">
+<a href="https://github.com/IkBrian/VI-Snow"><img src="https://raw.githubusercontent.com/IkBrian/VI-Snow/main/docs/banner.png" width="50%" alt="VI-Snow"></a>
+
+**[VI-Snow](https://github.com/IkBrian/VI-Snow)**<br/>
+<sub>Let it snow in Leonida: the game's own unused snow on the ground and falling from the sky. Press F11 to turn it on or off.</sub>
+
+<sub>`C++` · `snow renderer` · `one key`</sub>
+
+[![Release](https://img.shields.io/github/v/release/IkBrian/VI-Snow?style=flat-square&color=c9349b&label=&labelColor=1d0a33)](https://github.com/IkBrian/VI-Snow/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/IkBrian/VI-Snow/total?style=flat-square&color=8e2a8c&label=downloads&labelColor=1d0a33)](https://github.com/IkBrian/VI-Snow/releases)
 </td>
 </tr>
 </table>
