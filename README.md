@@ -15,7 +15,7 @@ I'm the founder and developer of **[One Life Hardcore](https://github.com/One-Li
 
 <table>
 <tr>
-<td align="center" width="25%"><h3>2,200+</h3><sub>players on One Life Hardcore</sub></td>
+<td align="center" width="25%"><h3>2,100+</h3><sub>players on One Life Hardcore</sub></td>
 <td align="center" width="25%"><h3>40</h3><sub>custom Minecraft plugins</sub></td>
 <td align="center" width="25%"><h3>5</h3><sub>open-source GTA VI mods</sub></td>
 <td align="center" width="25%"><h3>12,000+</h3><sub>mod downloads so far</sub></td>
