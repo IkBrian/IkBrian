@@ -15,10 +15,10 @@ I'm the founder and developer of **[One Life Hardcore](https://github.com/One-Li
 
 <table>
 <tr>
-<td align="center" width="25%"><h3>1,600+</h3><sub>players on One Life Hardcore</sub></td>
-<td align="center" width="25%"><h3>38</h3><sub>custom Minecraft plugins</sub></td>
+<td align="center" width="25%"><h3>2,200+</h3><sub>players on One Life Hardcore</sub></td>
+<td align="center" width="25%"><h3>40</h3><sub>custom Minecraft plugins</sub></td>
 <td align="center" width="25%"><h3>5</h3><sub>open-source GTA VI mods</sub></td>
-<td align="center" width="25%"><h3>2,000+</h3><sub>mod downloads in the first week</sub></td>
+<td align="center" width="25%"><h3>12,000+</h3><sub>mod downloads so far</sub></td>
 </tr>
 </table>
 
@@ -31,9 +31,9 @@ I'm the founder and developer of **[One Life Hardcore](https://github.com/One-Li
 </td>
 <td>
 
-A real hardcore Minecraft SMP, where death actually matters. A proxy network with a lobby queue and three survival servers: **One Life Hardcore**, **One Life Hardcore 2.0** and **Semi Hardcore** (Blood Moons, raids and relics), all running on custom software.
+A real hardcore Minecraft SMP, where death actually matters: die once and you're out. Java and Bedrock players share one survival world, behind a lobby with its own queue. In December 2026 everyone moved to a fresh world, and the original server retired as **One Life Hardcore Legacy**.
 
-`Java` · `Paper + Velocity` · `38 custom plugins` · `website, wiki and admin panel` · `Discord bot`
+`Java` · `Paper + Velocity` · `40 custom plugins` · `website, wiki and admin panel` · `Discord bot`
 
 [![Players online](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.mcsrvstat.us%2F3%2Fplay.onelifehardcore.net&query=%24.players.online&suffix=%20online&label=play.onelifehardcore.net&color=22c55e&style=flat-square)](https://onelifehardcore.net)
 [![Website](https://img.shields.io/badge/onelifehardcore.net-visit-0ea5e9?style=flat-square)](https://onelifehardcore.net)
@@ -77,9 +77,9 @@ Free and open source, one drop-in file each, and they work together.
 <a href="https://github.com/IkBrian/VI-CopBlips"><img src="https://raw.githubusercontent.com/IkBrian/VI-CopBlips/main/docs/modpage/banner.png" alt="VI-CopBlips"></a>
 
 **[VI-CopBlips](https://github.com/IkBrian/VI-CopBlips)**<br/>
-<sub>Police back on the minimap: red and blue flashing dots, like GTA V. Standalone, or as a VISE plugin.</sub>
+<sub>Police back on the minimap, and the colour shows which cops see you. Standalone, or as a VISE plugin.</sub>
 
-<sub>`C++` · `map blips` · `~0.02 ms per update`</sub>
+<sub>`C++` · `map blips` · `line of sight`</sub>
 
 [![Release](https://img.shields.io/github/v/release/IkBrian/VI-CopBlips?style=flat-square&color=c9349b&label=&labelColor=1d0a33)](https://github.com/IkBrian/VI-CopBlips/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/IkBrian/VI-CopBlips/total?style=flat-square&color=8e2a8c&label=downloads&labelColor=1d0a33)](https://github.com/IkBrian/VI-CopBlips/releases)
@@ -115,7 +115,7 @@ Free and open source, one drop-in file each, and they work together.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,cpp,ts,js,html,css,bash&perline=7" alt="Java, C++, TypeScript, JavaScript, HTML, CSS, Bash"><br/>
+<img src="https://skillicons.dev/icons?i=java,cpp,ts,js,html,css,python,bash&perline=8" alt="Java, C++, TypeScript, JavaScript, HTML, CSS, Python, Bash"><br/>
 <img src="https://skillicons.dev/icons?i=nodejs,express,react,vite,tailwind,linux,nginx,sqlite,gradle,git,discord&perline=11" alt="Node.js, Express, React, Vite, Tailwind, Linux, nginx, SQLite, Gradle, Git, Discord"><br/>
 <sub>Plus <b>Paper</b> and <b>Velocity</b> for the Minecraft side, and <b>Dear ImGui + Direct3D 11</b> for the mods.</sub>
 
